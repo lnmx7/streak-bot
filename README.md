@@ -2,7 +2,7 @@
 
 > A Discord bot that rewards showing up every day: /checkin once a day grows your streak, and missing a day resets it to 1. /streak shows your streak, best streak and total check-ins, /top shows the leaderboard, and milestone messages appear at 3, 7, 30 and 100 days. The day starts by the timezone you set, and data is saved in data.json.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/streak-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/streak_bot.zip)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/streak-bot) · [⬇️ Download / تحميل](https://lnmxapp.com/files/streak_bot.zip)
 
 **Version:** 1.0.0  
 **Language:** JavaScript  
@@ -42,6 +42,6 @@ node index.js
 بوت ديسكورد يشجّع الأعضاء على التواجد كل يوم: أمر /checkin مرة باليوم يزيد سلسلتك (Streak)، ولو فاتك يوم ترجع من 1. فيه /streak لعرض سلسلتك وأطول سلسلة ومجموع أيام حضورك، و/top لمتصدّري السلاسل، ورسائل تشجيع عند 3 و7 و30 و100 يوم. بداية اليوم حسب التوقيت اللي تحدده، والبيانات في data.json.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/streak-bot/releases)
